@@ -1,0 +1,17 @@
+from bank_account import BankAccount
+
+account1 = BankAccount("12345", 10000)
+
+print(account1)
+
+account1.deposit(5000)
+print(account1)
+
+account2 = BankAccount('34573', 1000.53)
+
+print(account2)
+
+account2.withdraw(200)
+print(account2)
+
+print(account2.get_balance())
